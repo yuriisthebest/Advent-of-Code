@@ -34,6 +34,9 @@ class Task:
     def __init__(self):
         self.test, self.task = self.load()
 
+    def __repr__(self) -> str:
+        return f"<AoC{self.YEAR} Task{self.TASK_NUM:02}>"
+
     def run_part_1(self):
         # Run part 1
         self.IS_TEST = True
