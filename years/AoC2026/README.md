@@ -13,10 +13,10 @@ A list of the tasks of this year with explanations, difficulty judgements,
 - ![](https://via.placeholder.com/15/000000/000000?text=+) Very Hard
 
 
-### ![](https://via.placeholder.com/15/ffffff/000000?text=+) Day 1: 
-* **Question:** 
-* **Solution:** 
-* **Thoughts:** 
+### ![](https://via.placeholder.com/15/00ff00/000000?text=+) Day 1: Dusty Shed
+* **Question:** Find the three most / least common values in a list
+* **Solution:** Maintain a dictionary to count each seen number, then sort the dictionary based on the value
+* **Thoughts:** Another year has started! Starting off easy, especially compared to last year. Who knows where this train will bring us this year!
 
 ### ![](https://via.placeholder.com/15/ffffff/000000?text=+) Day 2: 
 * **Question:** 
