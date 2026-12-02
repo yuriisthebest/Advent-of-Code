@@ -18,10 +18,10 @@ A list of the tasks of this year with explanations, difficulty judgements,
 * **Solution:** Maintain a dictionary to count each seen number, then sort the dictionary based on the value
 * **Thoughts:** Another year has started! Starting off easy, especially compared to last year. Who knows where this train will bring us this year!
 
-### ![](https://via.placeholder.com/15/ffffff/000000?text=+) Day 2: 
-* **Question:** 
-* **Solution:** 
-* **Thoughts:** 
+### ![](https://via.placeholder.com/15/00ff00/000000?text=+) Day 2: 
+* **Question:** Convert letters to numbers to determine how far each instruction moves a pointer across a pattern. Then sort the instructions based on their maximal distance from each other.
+* **Solution:** The 'optimization' reordering is maximized when grouping all letters 'r' then 'v', 'b' 'g', 'y', 'o' in order. Measuring how much the pointer moves is not too difficult by subtracting the current position of the pointer from the next position in the pattern with modulo 6. ```moved_steps = (pattern_index_of_instrution - current_position) % 6```
+* **Thoughts:** It's already starting to get trickier. Still an easy challenge, but it took some time to figure out the pattern and the optimal instruction strategy.
 
 ### ![](https://via.placeholder.com/15/ffffff/000000?text=+) Day 3: 
 * **Question:** 
