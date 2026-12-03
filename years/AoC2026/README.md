@@ -23,10 +23,10 @@ A list of the tasks of this year with explanations, difficulty judgements,
 * **Solution:** The 'optimization' reordering is maximized when grouping all letters 'r' then 'v', 'b' 'g', 'y', 'o' in order. Measuring how much the pointer moves is not too difficult by subtracting the current position of the pointer from the next position in the pattern with modulo 6. ```moved_steps = (pattern_index_of_instrution - current_position) % 6```
 * **Thoughts:** It's already starting to get trickier. Still an easy challenge, but it took some time to figure out the pattern and the optimal instruction strategy.
 
-### ![](https://via.placeholder.com/15/ffffff/000000?text=+) Day 3: 
-* **Question:** 
-* **Solution:** 
-* **Thoughts:** 
+### ![](https://via.placeholder.com/15/00ff00/000000?text=+) Day 3: 
+* **Question:** Find (rotated) squares in a grid pattern
+* **Solution:** Consider each point in the grid as a top-left position of the square. Check every possible size and rotation square from that position.
+* **Thoughts:** Nice puzzle. Easy to spot a solution but you can easily make a small mistake. In part 2 I forgot that I hard checked the top-left point as being on the square, which is the case for part 1 but not part 2.
 
 ### ![](https://via.placeholder.com/15/ffffff/000000?text=+) Day 4: 
 * **Question:** 
