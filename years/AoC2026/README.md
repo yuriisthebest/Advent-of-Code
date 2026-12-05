@@ -33,10 +33,10 @@ A list of the tasks of this year with explanations, difficulty judgements,
 * **Solution:** Each position in a given pattern has to match all the characters in a given string at the locations that where the index of the string modulo the pattern length is equal to the index of the characater of the pattern. In short, the first character in the pattern of length 3 will match the first, fourth, seventh, etc index of the given string. A pattern is valid as long as these matches in the string consists of only wild cards and 1 other character, for all indexes of the pattern. Check each index of possible pattern lengths for that property to find the minimal required pattern length.
 * **Thoughts:** The complexity is increasing. A fun puzzle where it took some reading and thinking before understanding the required logic.
 
-### ![](https://via.placeholder.com/15/ffffff/000000?text=+) Day 5: 
-* **Question:** 
-* **Solution:** 
-* **Thoughts:** 
+### ![](https://via.placeholder.com/15/ff9900/000000?text=+) Day 5: Rhythmic Factory 
+* **Question:** Which numbers can be reached using any number of operations from a given set.
+* **Solution:** Keep track of which numbers have been found and which haven't been checked. Check each unchecked number against all possible operations and add new numbers to the reached and unchecked trackers.
+* **Thoughts:** I first tried the naive way to check all combinations, maybe to was feasible. Nine possible operations isn't that much, but I forgot that they can be infinitely stacked resulting in many different possibilities. After a bit of thinkering it was clear that the correct method was to look from the possible numbers perspective instead of the operations perspective. For now classed as medium because it did take me some time to figure it out, might readjust later as the challenge itself is actually fairly straight forward.
 
 ### ![](https://via.placeholder.com/15/ffffff/000000?text=+) Day 6: 
 * **Question:** 
